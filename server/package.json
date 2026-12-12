@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "serverless": "^2.0.0"
+    "serverless": "^4.49.0"
   },
   "dependencies": {
     "body-parser": "^1.19.0",
